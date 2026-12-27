@@ -136,7 +136,7 @@ const TEAM_MEMBERS = [
   {
     name: "Abhishek Manoj",
     role: "JRF",
-    about: "Member of the lab since 2025.\nCurrently working as a Junior Research Fellow in the Roy lab after completing my bachelor's in biotechnology from Ramaiah Institute of Technology.:))",
+    about: "Member of the lab since 2025.\nCurrently working as a Junior Research Fellow in the Roy lab after completing my bachelor's in biotechnology from Ramaiah Institute of Technology.",
     image: "images/abhishek1.jpg",
   },
   {
